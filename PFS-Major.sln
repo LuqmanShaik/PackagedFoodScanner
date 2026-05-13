@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PFS-Major", "PFS-Major.csproj", "{D16358AA-C035-CE5E-6318-2AC87D1FB9B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D16358AA-C035-CE5E-6318-2AC87D1FB9B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D16358AA-C035-CE5E-6318-2AC87D1FB9B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D16358AA-C035-CE5E-6318-2AC87D1FB9B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D16358AA-C035-CE5E-6318-2AC87D1FB9B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DB3A0CC-5203-4467-8E3A-4156C6192438}
+	EndGlobalSection
+EndGlobal
